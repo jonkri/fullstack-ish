@@ -10,7 +10,7 @@ function App() {
     fetch("/api")
       .then((response) => response.json())
       .then((result) => {
-        alert(`Hello ${result.hejsan}!`);
+        alert(`Hello from ${result[0].name}!`);
       });
   }, []);
 
